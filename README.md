@@ -2,6 +2,8 @@
 
 Project sử dụng ảnh X-quang ngực và metadata của NIH ChestX-ray14 để dự đoán tuổi bệnh nhân bằng mô hình hồi quy.
 
+Model đã train trong bài: https://drive.google.com/drive/folders/1fjrFGC0GbL4XoiDWgRdNVh87ib5qIRWU?usp=drive_link
+
 ## Mô hình
 
 - Backbone: `EfficientNetV2-S`.
