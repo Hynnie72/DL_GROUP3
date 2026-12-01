@@ -1,0 +1,12 @@
+{
+  "experiment": "experiment",
+  "loss_fn": "mae",
+  "augment_strategy": "standard",
+  "epochs_trained": 28,
+  "best_epoch": 28,
+  "best_val_mae": 3.1574241436502035,
+  "test_mae": 4.855952989056045,
+  "test_mse": 40.90627214757522,
+  "test_rmse": 6.395801134148499,
+  "test_r2": 0.8473443506531638
+}

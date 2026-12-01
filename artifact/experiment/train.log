@@ -1,0 +1,1008 @@
+[2026-11-22 10:28:55] INFO – ============================================================
+[2026-11-22 10:28:55] INFO – Medical Image Regression — Chest X-ray Age Prediction
+[2026-11-22 10:28:55] INFO – Experiment: experiment
+[2026-11-22 10:28:55] INFO – Loss function   : MAE
+[2026-11-22 10:28:55] INFO – Aug strategy    : standard
+[2026-11-22 10:28:55] INFO – L1 regularisation: OFF
+[2026-11-22 10:28:55] INFO – L2 (weight_decay): 0.0001
+[2026-11-22 10:28:55] INFO – Epochs: 30, Batch: 32, LR: 0.0001
+[2026-11-22 10:28:55] INFO – Metadata dim    : 16  (sex=1, view=1, findings=14)
+[2026-11-22 10:28:55] INFO – Finding labels  : ['Atelectasis', 'Cardiomegaly', 'Consolidation', 'Edema', 'Effusion', 'Emphysema', 'Fibrosis', 'Hernia', 'Infiltration', 'Mass', 'Nodule', 'Pleural_Thickening', 'Pneumonia', 'Pneumothorax']
+[2026-11-22 10:28:55] INFO – ============================================================
+[2026-11-22 10:28:55] INFO – Device: cuda
+[2026-11-22 10:28:55] INFO –   GPU: NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-11-22 10:28:55] INFO –   VRAM total : 6.4 GB
+[2026-11-22 10:28:55] INFO –   CUDA version: 12.1
+[2026-11-22 10:28:55] INFO –   PyTorch version: 2.5.1+cu121
+[2026-11-22 10:28:55] INFO – Building datasets …
+[2026-11-22 10:29:02] INFO – ============================================================
+[2026-11-22 10:29:02] INFO – Medical Image Regression — Chest X-ray Age Prediction
+[2026-11-22 10:29:02] INFO – Experiment: experiment
+[2026-11-22 10:29:02] INFO – Loss function   : MAE
+[2026-11-22 10:29:02] INFO – Aug strategy    : standard
+[2026-11-22 10:29:02] INFO – L1 regularisation: OFF
+[2026-11-22 10:29:02] INFO – L2 (weight_decay): 0.0001
+[2026-11-22 10:29:02] INFO – Epochs: 30, Batch: 32, LR: 0.0001
+[2026-11-22 10:29:02] INFO – Metadata dim    : 16  (sex=1, view=1, findings=14)
+[2026-11-22 10:29:02] INFO – Finding labels  : ['Atelectasis', 'Cardiomegaly', 'Consolidation', 'Edema', 'Effusion', 'Emphysema', 'Fibrosis', 'Hernia', 'Infiltration', 'Mass', 'Nodule', 'Pleural_Thickening', 'Pneumonia', 'Pneumothorax']
+[2026-11-22 10:29:02] INFO – ============================================================
+[2026-11-22 10:29:02] INFO – Device: cuda
+[2026-11-22 10:29:02] INFO –   GPU: NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-11-22 10:29:02] INFO –   VRAM total : 6.4 GB
+[2026-11-22 10:29:02] INFO –   CUDA version: 12.1
+[2026-11-22 10:29:02] INFO –   PyTorch version: 2.5.1+cu121
+[2026-11-22 10:29:02] INFO – Building datasets …
+[2026-11-22 10:31:18] INFO – ============================================================
+[2026-11-22 10:31:18] INFO – Medical Image Regression — Chest X-ray Age Prediction
+[2026-11-22 10:31:18] INFO – Experiment: experiment
+[2026-11-22 10:31:18] INFO – Loss function   : MAE
+[2026-11-22 10:31:18] INFO – Aug strategy    : standard
+[2026-11-22 10:31:18] INFO – L1 regularisation: OFF
+[2026-11-22 10:31:18] INFO – L2 (weight_decay): 0.0001
+[2026-11-22 10:31:18] INFO – Epochs: 30, Batch: 32, LR: 0.0001
+[2026-11-22 10:31:18] INFO – Metadata dim    : 16  (sex=1, view=1, findings=14)
+[2026-11-22 10:31:18] INFO – Finding labels  : ['Atelectasis', 'Cardiomegaly', 'Consolidation', 'Edema', 'Effusion', 'Emphysema', 'Fibrosis', 'Hernia', 'Infiltration', 'Mass', 'Nodule', 'Pleural_Thickening', 'Pneumonia', 'Pneumothorax']
+[2026-11-22 10:31:18] INFO – ============================================================
+[2026-11-22 10:31:18] INFO – Device: cuda
+[2026-11-22 10:31:18] INFO –   GPU: NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-11-22 10:31:18] INFO –   VRAM total : 6.4 GB
+[2026-11-22 10:31:18] INFO –   CUDA version: 12.1
+[2026-11-22 10:31:18] INFO –   PyTorch version: 2.5.1+cu121
+[2026-11-22 10:31:18] INFO – Building datasets …
+[2026-11-22 10:32:11] INFO – ============================================================
+[2026-11-22 10:32:11] INFO – Medical Image Regression — Chest X-ray Age Prediction
+[2026-11-22 10:32:11] INFO – Experiment: experiment
+[2026-11-22 10:32:11] INFO – Loss function   : MAE
+[2026-11-22 10:32:11] INFO – Aug strategy    : standard
+[2026-11-22 10:32:11] INFO – L1 regularisation: OFF
+[2026-11-22 10:32:11] INFO – L2 (weight_decay): 0.0001
+[2026-11-22 10:32:11] INFO – Epochs: 30, Batch: 32, LR: 0.0001
+[2026-11-22 10:32:11] INFO – Metadata dim    : 16  (sex=1, view=1, findings=14)
+[2026-11-22 10:32:11] INFO – Finding labels  : ['Atelectasis', 'Cardiomegaly', 'Consolidation', 'Edema', 'Effusion', 'Emphysema', 'Fibrosis', 'Hernia', 'Infiltration', 'Mass', 'Nodule', 'Pleural_Thickening', 'Pneumonia', 'Pneumothorax']
+[2026-11-22 10:32:11] INFO – ============================================================
+[2026-11-22 10:32:11] INFO – Device: cuda
+[2026-11-22 10:32:11] INFO –   GPU: NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-11-22 10:32:11] INFO –   VRAM total : 6.4 GB
+[2026-11-22 10:32:11] INFO –   CUDA version: 12.1
+[2026-11-22 10:32:11] INFO –   PyTorch version: 2.5.1+cu121
+[2026-11-22 10:32:11] INFO – Building datasets …
+[2026-11-22 10:32:12] INFO – Dataset split — Train: 77860, Val: 8651, Test: 25595
+[2026-11-22 10:32:12] INFO – Target 'Patient Age' stats (train+val): mean=46.6, std=16.7, min=1, max=95
+[2026-11-22 10:32:12] INFO – Building model (MetadataAwareEfficientNetV2) …
+[2026-11-22 10:32:18] INFO – Trainable parameters: 20,666,977
+[2026-11-22 10:32:18] INFO – Criterion : L1Loss (MAE)
+[2026-11-22 10:32:18] INFO – Optimizer : AdamW (lr=0.0001, weight_decay=0.0001)
+[2026-11-22 10:32:18] INFO – Scheduler : plateau
+[2026-11-22 10:32:18] INFO – Starting training from epoch 1 to 30.
+[2026-11-22 11:06:53] INFO – ============================================================
+[2026-11-22 11:06:53] INFO – Medical Image Regression — Chest X-ray Age Prediction
+[2026-11-22 11:06:53] INFO – Experiment: experiment
+[2026-11-22 11:06:53] INFO – Loss function   : MAE
+[2026-11-22 11:06:53] INFO – Aug strategy    : standard
+[2026-11-22 11:06:53] INFO – L1 regularisation: OFF
+[2026-11-22 11:06:53] INFO – L2 (weight_decay): 0.0001
+[2026-11-22 11:06:53] INFO – Epochs: 30, Batch: 32, LR: 0.0001
+[2026-11-22 11:06:53] INFO – Metadata dim    : 16  (sex=1, view=1, findings=14)
+[2026-11-22 11:06:53] INFO – Finding labels  : ['Atelectasis', 'Cardiomegaly', 'Consolidation', 'Edema', 'Effusion', 'Emphysema', 'Fibrosis', 'Hernia', 'Infiltration', 'Mass', 'Nodule', 'Pleural_Thickening', 'Pneumonia', 'Pneumothorax']
+[2026-11-22 11:06:53] INFO – ============================================================
+[2026-11-22 11:06:53] INFO – Device: cuda
+[2026-11-22 11:06:53] INFO –   GPU: NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-11-22 11:06:53] INFO –   VRAM total : 6.4 GB
+[2026-11-22 11:06:53] INFO –   CUDA version: 12.1
+[2026-11-22 11:06:53] INFO –   PyTorch version: 2.5.1+cu121
+[2026-11-22 11:06:53] INFO – Building datasets …
+[2026-11-22 11:06:54] INFO – Dataset split — Train: 77860, Val: 8651, Test: 25595
+[2026-11-22 11:06:54] INFO – Target 'Patient Age' stats (train+val): mean=46.6, std=16.7, min=1, max=95
+[2026-11-22 11:06:54] INFO – Building model (MetadataAwareEfficientNetV2) …
+[2026-11-22 11:06:54] INFO – Trainable parameters: 20,666,977
+[2026-11-22 11:06:55] INFO – Criterion : L1Loss (MAE)
+[2026-11-22 11:06:55] INFO – Optimizer : AdamW (lr=0.0001, weight_decay=0.0001)
+[2026-11-22 11:06:55] INFO – Scheduler : plateau
+[2026-11-22 11:06:55] INFO – Starting training from epoch 1 to 30.
+[2026-11-22 11:21:43] INFO – ============================================================
+[2026-11-22 11:21:43] INFO – EPOCH [1/30]
+[2026-11-22 11:21:43] INFO – ============================================================
+[2026-11-22 11:21:43] INFO – [TRAIN]
+[2026-11-22 11:21:43] INFO –   - Loss (MAE): 6.86899
+[2026-11-22 11:21:43] INFO –   - MAE              : 6.8690 years
+[2026-11-22 11:21:43] INFO –   - MSE              : 100.9928
+[2026-11-22 11:21:43] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 11:21:43] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 11:21:43] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 11:21:43] INFO –   - Samples          : 77860
+[2026-11-22 11:21:43] INFO –   - Grad Clip        : 1.0
+[2026-11-22 11:21:43] INFO – [VALIDATION]
+[2026-11-22 11:21:43] INFO –   - Loss (MAE): 4.77900
+[2026-11-22 11:21:43] INFO –   - MAE  : 4.7790 years
+[2026-11-22 11:21:43] INFO –   - MSE  : 37.9552
+[2026-11-22 11:21:43] INFO –   - RMSE : 6.1608
+[2026-11-22 11:21:43] INFO –   - R²   : 0.8649
+[2026-11-22 11:21:43] INFO – [MODEL STATUS]
+[2026-11-22 11:21:43] INFO –   - Best Val MAE : inf years
+[2026-11-22 11:21:43] INFO –   - Best Epoch   : 0
+[2026-11-22 11:21:43] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 11:21:43] INFO –   - Epoch Duration: 14:48
+[2026-11-22 11:21:43] INFO – ------------------------------------------------------------
+[2026-11-22 11:21:43] INFO –   → Latest checkpoint saved (epoch 1).
+[2026-11-22 11:21:44] INFO –   ★ New best Val MAE = 4.7790 at epoch 1 → best_model.pth saved.
+[2026-11-22 11:36:54] INFO – ============================================================
+[2026-11-22 11:36:54] INFO – EPOCH [2/30]
+[2026-11-22 11:36:54] INFO – ============================================================
+[2026-11-22 11:36:54] INFO – [TRAIN]
+[2026-11-22 11:36:54] INFO –   - Loss (MAE): 5.02015
+[2026-11-22 11:36:54] INFO –   - MAE              : 5.0202 years
+[2026-11-22 11:36:54] INFO –   - MSE              : 42.2048
+[2026-11-22 11:36:54] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 11:36:54] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 11:36:54] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 11:36:54] INFO –   - Samples          : 77860
+[2026-11-22 11:36:54] INFO –   - Grad Clip        : 1.0
+[2026-11-22 11:36:54] INFO – [VALIDATION]
+[2026-11-22 11:36:54] INFO –   - Loss (MAE): 4.60098
+[2026-11-22 11:36:54] INFO –   - MAE  : 4.6010 years
+[2026-11-22 11:36:54] INFO –   - MSE  : 35.7178
+[2026-11-22 11:36:54] INFO –   - RMSE : 5.9764
+[2026-11-22 11:36:54] INFO –   - R²   : 0.8728
+[2026-11-22 11:36:54] INFO – [MODEL STATUS]
+[2026-11-22 11:36:54] INFO –   - Best Val MAE : 4.7790 years
+[2026-11-22 11:36:54] INFO –   - Best Epoch   : 1
+[2026-11-22 11:36:54] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 11:36:54] INFO –   - Epoch Duration: 15:09
+[2026-11-22 11:36:54] INFO – ------------------------------------------------------------
+[2026-11-22 11:36:55] INFO –   → Latest checkpoint saved (epoch 2).
+[2026-11-22 11:36:56] INFO –   ★ New best Val MAE = 4.6010 at epoch 2 → best_model.pth saved.
+[2026-11-22 11:51:00] INFO – ============================================================
+[2026-11-22 11:51:00] INFO – EPOCH [3/30]
+[2026-11-22 11:51:00] INFO – ============================================================
+[2026-11-22 11:51:00] INFO – [TRAIN]
+[2026-11-22 11:51:00] INFO –   - Loss (MAE): 4.60799
+[2026-11-22 11:51:00] INFO –   - MAE              : 4.6080 years
+[2026-11-22 11:51:00] INFO –   - MSE              : 35.5851
+[2026-11-22 11:51:00] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 11:51:00] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 11:51:00] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 11:51:00] INFO –   - Samples          : 77860
+[2026-11-22 11:51:00] INFO –   - Grad Clip        : 1.0
+[2026-11-22 11:51:00] INFO – [VALIDATION]
+[2026-11-22 11:51:00] INFO –   - Loss (MAE): 4.11583
+[2026-11-22 11:51:00] INFO –   - MAE  : 4.1158 years
+[2026-11-22 11:51:00] INFO –   - MSE  : 28.3765
+[2026-11-22 11:51:00] INFO –   - RMSE : 5.3270
+[2026-11-22 11:51:00] INFO –   - R²   : 0.8990
+[2026-11-22 11:51:00] INFO – [MODEL STATUS]
+[2026-11-22 11:51:00] INFO –   - Best Val MAE : 4.6010 years
+[2026-11-22 11:51:00] INFO –   - Best Epoch   : 2
+[2026-11-22 11:51:00] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 11:51:00] INFO –   - Epoch Duration: 14:04
+[2026-11-22 11:51:00] INFO – ------------------------------------------------------------
+[2026-11-22 11:51:01] INFO –   → Latest checkpoint saved (epoch 3).
+[2026-11-22 11:51:01] INFO –   ★ New best Val MAE = 4.1158 at epoch 3 → best_model.pth saved.
+[2026-11-22 12:04:52] INFO – ============================================================
+[2026-11-22 12:04:52] INFO – EPOCH [4/30]
+[2026-11-22 12:04:52] INFO – ============================================================
+[2026-11-22 12:04:52] INFO – [TRAIN]
+[2026-11-22 12:04:52] INFO –   - Loss (MAE): 4.32520
+[2026-11-22 12:04:52] INFO –   - MAE              : 4.3252 years
+[2026-11-22 12:04:52] INFO –   - MSE              : 31.4251
+[2026-11-22 12:04:52] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 12:04:52] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 12:04:52] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 12:04:52] INFO –   - Samples          : 77860
+[2026-11-22 12:04:52] INFO –   - Grad Clip        : 1.0
+[2026-11-22 12:04:52] INFO – [VALIDATION]
+[2026-11-22 12:04:52] INFO –   - Loss (MAE): 4.05349
+[2026-11-22 12:04:52] INFO –   - MAE  : 4.0535 years
+[2026-11-22 12:04:52] INFO –   - MSE  : 27.0502
+[2026-11-22 12:04:52] INFO –   - RMSE : 5.2010
+[2026-11-22 12:04:52] INFO –   - R²   : 0.9037
+[2026-11-22 12:04:52] INFO – [MODEL STATUS]
+[2026-11-22 12:04:52] INFO –   - Best Val MAE : 4.1158 years
+[2026-11-22 12:04:52] INFO –   - Best Epoch   : 3
+[2026-11-22 12:04:52] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 12:04:52] INFO –   - Epoch Duration: 13:49
+[2026-11-22 12:04:52] INFO – ------------------------------------------------------------
+[2026-11-22 12:04:52] INFO –   → Latest checkpoint saved (epoch 4).
+[2026-11-22 12:04:53] INFO –   ★ New best Val MAE = 4.0535 at epoch 4 → best_model.pth saved.
+[2026-11-22 12:18:44] INFO – ============================================================
+[2026-11-22 12:18:44] INFO – EPOCH [5/30]
+[2026-11-22 12:18:44] INFO – ============================================================
+[2026-11-22 12:18:44] INFO – [TRAIN]
+[2026-11-22 12:18:44] INFO –   - Loss (MAE): 4.11092
+[2026-11-22 12:18:44] INFO –   - MAE              : 4.1109 years
+[2026-11-22 12:18:44] INFO –   - MSE              : 28.3781
+[2026-11-22 12:18:44] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 12:18:44] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 12:18:44] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 12:18:44] INFO –   - Samples          : 77860
+[2026-11-22 12:18:44] INFO –   - Grad Clip        : 1.0
+[2026-11-22 12:18:44] INFO – [VALIDATION]
+[2026-11-22 12:18:44] INFO –   - Loss (MAE): 3.95031
+[2026-11-22 12:18:44] INFO –   - MAE  : 3.9503 years
+[2026-11-22 12:18:44] INFO –   - MSE  : 26.3521
+[2026-11-22 12:18:44] INFO –   - RMSE : 5.1334
+[2026-11-22 12:18:44] INFO –   - R²   : 0.9062
+[2026-11-22 12:18:44] INFO – [MODEL STATUS]
+[2026-11-22 12:18:44] INFO –   - Best Val MAE : 4.0535 years
+[2026-11-22 12:18:44] INFO –   - Best Epoch   : 4
+[2026-11-22 12:18:44] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 12:18:44] INFO –   - Epoch Duration: 13:50
+[2026-11-22 12:18:44] INFO – ------------------------------------------------------------
+[2026-11-22 12:18:44] INFO –   → Latest checkpoint saved (epoch 5).
+[2026-11-22 12:18:45] INFO –   ★ New best Val MAE = 3.9503 at epoch 5 → best_model.pth saved.
+[2026-11-22 12:35:20] INFO – ============================================================
+[2026-11-22 12:35:20] INFO – EPOCH [6/30]
+[2026-11-22 12:35:20] INFO – ============================================================
+[2026-11-22 12:35:20] INFO – [TRAIN]
+[2026-11-22 12:35:20] INFO –   - Loss (MAE): 3.94026
+[2026-11-22 12:35:20] INFO –   - MAE              : 3.9403 years
+[2026-11-22 12:35:20] INFO –   - MSE              : 26.1295
+[2026-11-22 12:35:20] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 12:35:20] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 12:35:20] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 12:35:20] INFO –   - Samples          : 77860
+[2026-11-22 12:35:20] INFO –   - Grad Clip        : 1.0
+[2026-11-22 12:35:20] INFO – [VALIDATION]
+[2026-11-22 12:35:20] INFO –   - Loss (MAE): 4.16509
+[2026-11-22 12:35:20] INFO –   - MAE  : 4.1651 years
+[2026-11-22 12:35:20] INFO –   - MSE  : 29.2155
+[2026-11-22 12:35:20] INFO –   - RMSE : 5.4051
+[2026-11-22 12:35:20] INFO –   - R²   : 0.8960
+[2026-11-22 12:35:20] INFO – [MODEL STATUS]
+[2026-11-22 12:35:20] INFO –   - Best Val MAE : 3.9503 years
+[2026-11-22 12:35:20] INFO –   - Best Epoch   : 5
+[2026-11-22 12:35:20] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 12:35:20] INFO –   - Epoch Duration: 16:34
+[2026-11-22 12:35:20] INFO – ------------------------------------------------------------
+[2026-11-22 12:35:22] INFO –   → Latest checkpoint saved (epoch 6).
+[2026-11-22 13:03:07] INFO – ============================================================
+[2026-11-22 13:03:07] INFO – EPOCH [7/30]
+[2026-11-22 13:03:07] INFO – ============================================================
+[2026-11-22 13:03:07] INFO – [TRAIN]
+[2026-11-22 13:03:07] INFO –   - Loss (MAE): 3.82168
+[2026-11-22 13:03:07] INFO –   - MAE              : 3.8217 years
+[2026-11-22 13:03:07] INFO –   - MSE              : 24.5731
+[2026-11-22 13:03:07] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 13:03:07] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 13:03:07] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 13:03:07] INFO –   - Samples          : 77860
+[2026-11-22 13:03:07] INFO –   - Grad Clip        : 1.0
+[2026-11-22 13:03:07] INFO – [VALIDATION]
+[2026-11-22 13:03:07] INFO –   - Loss (MAE): 3.84923
+[2026-11-22 13:03:07] INFO –   - MAE  : 3.8492 years
+[2026-11-22 13:03:07] INFO –   - MSE  : 25.2226
+[2026-11-22 13:03:07] INFO –   - RMSE : 5.0222
+[2026-11-22 13:03:07] INFO –   - R²   : 0.9102
+[2026-11-22 13:03:07] INFO – [MODEL STATUS]
+[2026-11-22 13:03:07] INFO –   - Best Val MAE : 3.9503 years
+[2026-11-22 13:03:07] INFO –   - Best Epoch   : 5
+[2026-11-22 13:03:07] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 13:03:07] INFO –   - Epoch Duration: 27:43
+[2026-11-22 13:03:07] INFO – ------------------------------------------------------------
+[2026-11-22 13:03:09] INFO –   → Latest checkpoint saved (epoch 7).
+[2026-11-22 13:03:10] INFO –   ★ New best Val MAE = 3.8492 at epoch 7 → best_model.pth saved.
+[2026-11-22 13:20:41] INFO – ============================================================
+[2026-11-22 13:20:41] INFO – EPOCH [8/30]
+[2026-11-22 13:20:41] INFO – ============================================================
+[2026-11-22 13:20:41] INFO – [TRAIN]
+[2026-11-22 13:20:41] INFO –   - Loss (MAE): 3.68968
+[2026-11-22 13:20:41] INFO –   - MAE              : 3.6897 years
+[2026-11-22 13:20:41] INFO –   - MSE              : 22.9427
+[2026-11-22 13:20:41] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 13:20:41] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 13:20:41] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 13:20:41] INFO –   - Samples          : 77860
+[2026-11-22 13:20:41] INFO –   - Grad Clip        : 1.0
+[2026-11-22 13:20:41] INFO – [VALIDATION]
+[2026-11-22 13:20:41] INFO –   - Loss (MAE): 3.65979
+[2026-11-22 13:20:41] INFO –   - MAE  : 3.6598 years
+[2026-11-22 13:20:41] INFO –   - MSE  : 22.8870
+[2026-11-22 13:20:41] INFO –   - RMSE : 4.7840
+[2026-11-22 13:20:41] INFO –   - R²   : 0.9185
+[2026-11-22 13:20:41] INFO – [MODEL STATUS]
+[2026-11-22 13:20:42] INFO –   - Best Val MAE : 3.8492 years
+[2026-11-22 13:20:42] INFO –   - Best Epoch   : 7
+[2026-11-22 13:20:42] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 13:20:42] INFO –   - Epoch Duration: 17:29
+[2026-11-22 13:20:42] INFO – ------------------------------------------------------------
+[2026-11-22 13:20:44] INFO –   → Latest checkpoint saved (epoch 8).
+[2026-11-22 13:20:46] INFO –   ★ New best Val MAE = 3.6598 at epoch 8 → best_model.pth saved.
+[2026-11-22 13:49:07] INFO – ============================================================
+[2026-11-22 13:49:07] INFO – EPOCH [9/30]
+[2026-11-22 13:49:07] INFO – ============================================================
+[2026-11-22 13:49:07] INFO – [TRAIN]
+[2026-11-22 13:49:07] INFO –   - Loss (MAE): 3.59403
+[2026-11-22 13:49:07] INFO –   - MAE              : 3.5940 years
+[2026-11-22 13:49:07] INFO –   - MSE              : 21.7758
+[2026-11-22 13:49:07] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 13:49:07] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 13:49:07] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 13:49:07] INFO –   - Samples          : 77860
+[2026-11-22 13:49:07] INFO –   - Grad Clip        : 1.0
+[2026-11-22 13:49:07] INFO – [VALIDATION]
+[2026-11-22 13:49:07] INFO –   - Loss (MAE): 3.95362
+[2026-11-22 13:49:07] INFO –   - MAE  : 3.9536 years
+[2026-11-22 13:49:07] INFO –   - MSE  : 26.4125
+[2026-11-22 13:49:07] INFO –   - RMSE : 5.1393
+[2026-11-22 13:49:07] INFO –   - R²   : 0.9060
+[2026-11-22 13:49:07] INFO – [MODEL STATUS]
+[2026-11-22 13:49:07] INFO –   - Best Val MAE : 3.6598 years
+[2026-11-22 13:49:07] INFO –   - Best Epoch   : 8
+[2026-11-22 13:49:07] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 13:49:07] INFO –   - Epoch Duration: 28:19
+[2026-11-22 13:49:07] INFO – ------------------------------------------------------------
+[2026-11-22 13:49:09] INFO –   → Latest checkpoint saved (epoch 9).
+[2026-11-22 14:17:49] INFO – ============================================================
+[2026-11-22 14:17:49] INFO – EPOCH [10/30]
+[2026-11-22 14:17:49] INFO – ============================================================
+[2026-11-22 14:17:49] INFO – [TRAIN]
+[2026-11-22 14:17:49] INFO –   - Loss (MAE): 3.46863
+[2026-11-22 14:17:49] INFO –   - MAE              : 3.4686 years
+[2026-11-22 14:17:49] INFO –   - MSE              : 20.4717
+[2026-11-22 14:17:49] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 14:17:49] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 14:17:49] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 14:17:49] INFO –   - Samples          : 77860
+[2026-11-22 14:17:49] INFO –   - Grad Clip        : 1.0
+[2026-11-22 14:17:49] INFO – [VALIDATION]
+[2026-11-22 14:17:49] INFO –   - Loss (MAE): 3.85414
+[2026-11-22 14:17:49] INFO –   - MAE  : 3.8541 years
+[2026-11-22 14:17:49] INFO –   - MSE  : 25.5059
+[2026-11-22 14:17:49] INFO –   - RMSE : 5.0503
+[2026-11-22 14:17:49] INFO –   - R²   : 0.9092
+[2026-11-22 14:17:49] INFO – [MODEL STATUS]
+[2026-11-22 14:17:49] INFO –   - Best Val MAE : 3.6598 years
+[2026-11-22 14:17:49] INFO –   - Best Epoch   : 8
+[2026-11-22 14:17:49] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 14:17:49] INFO –   - Epoch Duration: 28:38
+[2026-11-22 14:17:49] INFO – ------------------------------------------------------------
+[2026-11-22 14:17:51] INFO –   → Latest checkpoint saved (epoch 10).
+[2026-11-22 14:45:34] INFO – ============================================================
+[2026-11-22 14:45:34] INFO – EPOCH [11/30]
+[2026-11-22 14:45:34] INFO – ============================================================
+[2026-11-22 14:45:34] INFO – [TRAIN]
+[2026-11-22 14:45:34] INFO –   - Loss (MAE): 3.38552
+[2026-11-22 14:45:34] INFO –   - MAE              : 3.3855 years
+[2026-11-22 14:45:34] INFO –   - MSE              : 19.3821
+[2026-11-22 14:45:34] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 14:45:34] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 14:45:34] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 14:45:34] INFO –   - Samples          : 77860
+[2026-11-22 14:45:34] INFO –   - Grad Clip        : 1.0
+[2026-11-22 14:45:34] INFO – [VALIDATION]
+[2026-11-22 14:45:34] INFO –   - Loss (MAE): 3.54688
+[2026-11-22 14:45:34] INFO –   - MAE  : 3.5469 years
+[2026-11-22 14:45:34] INFO –   - MSE  : 21.8667
+[2026-11-22 14:45:34] INFO –   - RMSE : 4.6762
+[2026-11-22 14:45:34] INFO –   - R²   : 0.9222
+[2026-11-22 14:45:34] INFO – [MODEL STATUS]
+[2026-11-22 14:45:34] INFO –   - Best Val MAE : 3.6598 years
+[2026-11-22 14:45:34] INFO –   - Best Epoch   : 8
+[2026-11-22 14:45:34] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 14:45:34] INFO –   - Epoch Duration: 27:41
+[2026-11-22 14:45:34] INFO – ------------------------------------------------------------
+[2026-11-22 14:45:36] INFO –   → Latest checkpoint saved (epoch 11).
+[2026-11-22 14:45:38] INFO –   ★ New best Val MAE = 3.5469 at epoch 11 → best_model.pth saved.
+[2026-11-22 15:13:42] INFO – ============================================================
+[2026-11-22 15:13:42] INFO – EPOCH [12/30]
+[2026-11-22 15:13:42] INFO – ============================================================
+[2026-11-22 15:13:42] INFO – [TRAIN]
+[2026-11-22 15:13:42] INFO –   - Loss (MAE): 3.33609
+[2026-11-22 15:13:42] INFO –   - MAE              : 3.3361 years
+[2026-11-22 15:13:42] INFO –   - MSE              : 18.8770
+[2026-11-22 15:13:42] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 15:13:42] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 15:13:42] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 15:13:42] INFO –   - Samples          : 77860
+[2026-11-22 15:13:42] INFO –   - Grad Clip        : 1.0
+[2026-11-22 15:13:42] INFO – [VALIDATION]
+[2026-11-22 15:13:42] INFO –   - Loss (MAE): 3.60114
+[2026-11-22 15:13:42] INFO –   - MAE  : 3.6011 years
+[2026-11-22 15:13:42] INFO –   - MSE  : 22.4212
+[2026-11-22 15:13:42] INFO –   - RMSE : 4.7351
+[2026-11-22 15:13:42] INFO –   - R²   : 0.9202
+[2026-11-22 15:13:42] INFO – [MODEL STATUS]
+[2026-11-22 15:13:42] INFO –   - Best Val MAE : 3.5469 years
+[2026-11-22 15:13:42] INFO –   - Best Epoch   : 11
+[2026-11-22 15:13:42] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 15:13:42] INFO –   - Epoch Duration: 28:03
+[2026-11-22 15:13:42] INFO – ------------------------------------------------------------
+[2026-11-22 15:13:44] INFO –   → Latest checkpoint saved (epoch 12).
+[2026-11-22 15:41:31] INFO – ============================================================
+[2026-11-22 15:41:31] INFO – EPOCH [13/30]
+[2026-11-22 15:41:31] INFO – ============================================================
+[2026-11-22 15:41:31] INFO – [TRAIN]
+[2026-11-22 15:41:31] INFO –   - Loss (MAE): 3.25379
+[2026-11-22 15:41:31] INFO –   - MAE              : 3.2538 years
+[2026-11-22 15:41:31] INFO –   - MSE              : 17.9330
+[2026-11-22 15:41:31] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 15:41:31] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 15:41:31] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 15:41:31] INFO –   - Samples          : 77860
+[2026-11-22 15:41:31] INFO –   - Grad Clip        : 1.0
+[2026-11-22 15:41:31] INFO – [VALIDATION]
+[2026-11-22 15:41:31] INFO –   - Loss (MAE): 3.53868
+[2026-11-22 15:41:31] INFO –   - MAE  : 3.5387 years
+[2026-11-22 15:41:31] INFO –   - MSE  : 21.7629
+[2026-11-22 15:41:31] INFO –   - RMSE : 4.6651
+[2026-11-22 15:41:31] INFO –   - R²   : 0.9225
+[2026-11-22 15:41:31] INFO – [MODEL STATUS]
+[2026-11-22 15:41:31] INFO –   - Best Val MAE : 3.5469 years
+[2026-11-22 15:41:31] INFO –   - Best Epoch   : 11
+[2026-11-22 15:41:31] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 15:41:31] INFO –   - Epoch Duration: 27:44
+[2026-11-22 15:41:31] INFO – ------------------------------------------------------------
+[2026-11-22 15:41:33] INFO –   → Latest checkpoint saved (epoch 13).
+[2026-11-22 15:41:35] INFO –   ★ New best Val MAE = 3.5387 at epoch 13 → best_model.pth saved.
+[2026-11-22 16:09:10] INFO – ============================================================
+[2026-11-22 16:09:10] INFO – EPOCH [14/30]
+[2026-11-22 16:09:10] INFO – ============================================================
+[2026-11-22 16:09:10] INFO – [TRAIN]
+[2026-11-22 16:09:10] INFO –   - Loss (MAE): 3.17376
+[2026-11-22 16:09:10] INFO –   - MAE              : 3.1738 years
+[2026-11-22 16:09:10] INFO –   - MSE              : 17.0874
+[2026-11-22 16:09:10] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 16:09:10] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 16:09:10] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 16:09:10] INFO –   - Samples          : 77860
+[2026-11-22 16:09:10] INFO –   - Grad Clip        : 1.0
+[2026-11-22 16:09:10] INFO – [VALIDATION]
+[2026-11-22 16:09:10] INFO –   - Loss (MAE): 3.50122
+[2026-11-22 16:09:10] INFO –   - MAE  : 3.5012 years
+[2026-11-22 16:09:10] INFO –   - MSE  : 21.0136
+[2026-11-22 16:09:10] INFO –   - RMSE : 4.5841
+[2026-11-22 16:09:10] INFO –   - R²   : 0.9252
+[2026-11-22 16:09:10] INFO – [MODEL STATUS]
+[2026-11-22 16:09:10] INFO –   - Best Val MAE : 3.5387 years
+[2026-11-22 16:09:10] INFO –   - Best Epoch   : 13
+[2026-11-22 16:09:10] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 16:09:10] INFO –   - Epoch Duration: 27:34
+[2026-11-22 16:09:10] INFO – ------------------------------------------------------------
+[2026-11-22 16:09:12] INFO –   → Latest checkpoint saved (epoch 14).
+[2026-11-22 16:09:14] INFO –   ★ New best Val MAE = 3.5012 at epoch 14 → best_model.pth saved.
+[2026-11-22 16:37:19] INFO – ============================================================
+[2026-11-22 16:37:19] INFO – EPOCH [15/30]
+[2026-11-22 16:37:19] INFO – ============================================================
+[2026-11-22 16:37:19] INFO – [TRAIN]
+[2026-11-22 16:37:19] INFO –   - Loss (MAE): 3.13198
+[2026-11-22 16:37:19] INFO –   - MAE              : 3.1320 years
+[2026-11-22 16:37:19] INFO –   - MSE              : 16.5868
+[2026-11-22 16:37:19] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 16:37:19] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 16:37:19] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 16:37:19] INFO –   - Samples          : 77860
+[2026-11-22 16:37:19] INFO –   - Grad Clip        : 1.0
+[2026-11-22 16:37:19] INFO – [VALIDATION]
+[2026-11-22 16:37:19] INFO –   - Loss (MAE): 3.52119
+[2026-11-22 16:37:19] INFO –   - MAE  : 3.5212 years
+[2026-11-22 16:37:19] INFO –   - MSE  : 21.5470
+[2026-11-22 16:37:19] INFO –   - RMSE : 4.6419
+[2026-11-22 16:37:19] INFO –   - R²   : 0.9233
+[2026-11-22 16:37:19] INFO – [MODEL STATUS]
+[2026-11-22 16:37:19] INFO –   - Best Val MAE : 3.5012 years
+[2026-11-22 16:37:19] INFO –   - Best Epoch   : 14
+[2026-11-22 16:37:19] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 16:37:19] INFO –   - Epoch Duration: 28:03
+[2026-11-22 16:37:19] INFO – ------------------------------------------------------------
+[2026-11-22 16:37:21] INFO –   → Latest checkpoint saved (epoch 15).
+[2026-11-22 16:59:20] INFO – ============================================================
+[2026-11-22 16:59:20] INFO – EPOCH [16/30]
+[2026-11-22 16:59:20] INFO – ============================================================
+[2026-11-22 16:59:20] INFO – [TRAIN]
+[2026-11-22 16:59:20] INFO –   - Loss (MAE): 3.08623
+[2026-11-22 16:59:20] INFO –   - MAE              : 3.0862 years
+[2026-11-22 16:59:20] INFO –   - MSE              : 16.1150
+[2026-11-22 16:59:20] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 16:59:20] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 16:59:20] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 16:59:20] INFO –   - Samples          : 77860
+[2026-11-22 16:59:20] INFO –   - Grad Clip        : 1.0
+[2026-11-22 16:59:20] INFO – [VALIDATION]
+[2026-11-22 16:59:20] INFO –   - Loss (MAE): 3.39772
+[2026-11-22 16:59:20] INFO –   - MAE  : 3.3977 years
+[2026-11-22 16:59:20] INFO –   - MSE  : 19.7352
+[2026-11-22 16:59:20] INFO –   - RMSE : 4.4424
+[2026-11-22 16:59:20] INFO –   - R²   : 0.9297
+[2026-11-22 16:59:20] INFO – [MODEL STATUS]
+[2026-11-22 16:59:20] INFO –   - Best Val MAE : 3.5012 years
+[2026-11-22 16:59:20] INFO –   - Best Epoch   : 14
+[2026-11-22 16:59:20] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 16:59:20] INFO –   - Epoch Duration: 21:56
+[2026-11-22 16:59:20] INFO – ------------------------------------------------------------
+[2026-11-22 16:59:20] INFO –   → Latest checkpoint saved (epoch 16).
+[2026-11-22 16:59:21] INFO –   ★ New best Val MAE = 3.3977 at epoch 16 → best_model.pth saved.
+[2026-11-22 17:12:57] INFO – ============================================================
+[2026-11-22 17:12:57] INFO – EPOCH [17/30]
+[2026-11-22 17:12:57] INFO – ============================================================
+[2026-11-22 17:12:57] INFO – [TRAIN]
+[2026-11-22 17:12:57] INFO –   - Loss (MAE): 3.05311
+[2026-11-22 17:12:57] INFO –   - MAE              : 3.0531 years
+[2026-11-22 17:12:57] INFO –   - MSE              : 15.8459
+[2026-11-22 17:12:57] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 17:12:57] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 17:12:57] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 17:12:57] INFO –   - Samples          : 77860
+[2026-11-22 17:12:57] INFO –   - Grad Clip        : 1.0
+[2026-11-22 17:12:57] INFO – [VALIDATION]
+[2026-11-22 17:12:57] INFO –   - Loss (MAE): 3.67466
+[2026-11-22 17:12:57] INFO –   - MAE  : 3.6747 years
+[2026-11-22 17:12:57] INFO –   - MSE  : 23.3539
+[2026-11-22 17:12:57] INFO –   - RMSE : 4.8326
+[2026-11-22 17:12:57] INFO –   - R²   : 0.9169
+[2026-11-22 17:12:57] INFO – [MODEL STATUS]
+[2026-11-22 17:12:57] INFO –   - Best Val MAE : 3.3977 years
+[2026-11-22 17:12:57] INFO –   - Best Epoch   : 16
+[2026-11-22 17:12:57] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 17:12:57] INFO –   - Epoch Duration: 13:35
+[2026-11-22 17:12:57] INFO – ------------------------------------------------------------
+[2026-11-22 17:12:58] INFO –   → Latest checkpoint saved (epoch 17).
+[2026-11-22 17:27:01] INFO – ============================================================
+[2026-11-22 17:27:01] INFO – EPOCH [18/30]
+[2026-11-22 17:27:01] INFO – ============================================================
+[2026-11-22 17:27:01] INFO – [TRAIN]
+[2026-11-22 17:27:01] INFO –   - Loss (MAE): 2.97235
+[2026-11-22 17:27:01] INFO –   - MAE              : 2.9724 years
+[2026-11-22 17:27:01] INFO –   - MSE              : 14.9681
+[2026-11-22 17:27:01] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 17:27:01] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 17:27:01] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 17:27:01] INFO –   - Samples          : 77860
+[2026-11-22 17:27:01] INFO –   - Grad Clip        : 1.0
+[2026-11-22 17:27:01] INFO – [VALIDATION]
+[2026-11-22 17:27:01] INFO –   - Loss (MAE): 3.40185
+[2026-11-22 17:27:01] INFO –   - MAE  : 3.4018 years
+[2026-11-22 17:27:01] INFO –   - MSE  : 19.8482
+[2026-11-22 17:27:01] INFO –   - RMSE : 4.4551
+[2026-11-22 17:27:01] INFO –   - R²   : 0.9293
+[2026-11-22 17:27:01] INFO – [MODEL STATUS]
+[2026-11-22 17:27:01] INFO –   - Best Val MAE : 3.3977 years
+[2026-11-22 17:27:01] INFO –   - Best Epoch   : 16
+[2026-11-22 17:27:01] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 17:27:01] INFO –   - Epoch Duration: 14:02
+[2026-11-22 17:27:01] INFO – ------------------------------------------------------------
+[2026-11-22 17:27:01] INFO –   → Latest checkpoint saved (epoch 18).
+[2026-11-22 17:41:38] INFO – ============================================================
+[2026-11-22 17:41:38] INFO – EPOCH [19/30]
+[2026-11-22 17:41:38] INFO – ============================================================
+[2026-11-22 17:41:38] INFO – [TRAIN]
+[2026-11-22 17:41:38] INFO –   - Loss (MAE): 2.92908
+[2026-11-22 17:41:38] INFO –   - MAE              : 2.9291 years
+[2026-11-22 17:41:38] INFO –   - MSE              : 14.6061
+[2026-11-22 17:41:38] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 17:41:38] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 17:41:38] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 17:41:38] INFO –   - Samples          : 77860
+[2026-11-22 17:41:38] INFO –   - Grad Clip        : 1.0
+[2026-11-22 17:41:38] INFO – [VALIDATION]
+[2026-11-22 17:41:38] INFO –   - Loss (MAE): 3.38357
+[2026-11-22 17:41:38] INFO –   - MAE  : 3.3836 years
+[2026-11-22 17:41:38] INFO –   - MSE  : 19.9432
+[2026-11-22 17:41:38] INFO –   - RMSE : 4.4658
+[2026-11-22 17:41:38] INFO –   - R²   : 0.9290
+[2026-11-22 17:41:38] INFO – [MODEL STATUS]
+[2026-11-22 17:41:38] INFO –   - Best Val MAE : 3.3977 years
+[2026-11-22 17:41:38] INFO –   - Best Epoch   : 16
+[2026-11-22 17:41:38] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 17:41:38] INFO –   - Epoch Duration: 14:36
+[2026-11-22 17:41:38] INFO – ------------------------------------------------------------
+[2026-11-22 17:41:39] INFO –   → Latest checkpoint saved (epoch 19).
+[2026-11-22 17:41:40] INFO –   ★ New best Val MAE = 3.3836 at epoch 19 → best_model.pth saved.
+[2026-11-22 17:55:44] INFO – ============================================================
+[2026-11-22 17:55:44] INFO – EPOCH [20/30]
+[2026-11-22 17:55:44] INFO – ============================================================
+[2026-11-22 17:55:44] INFO – [TRAIN]
+[2026-11-22 17:55:44] INFO –   - Loss (MAE): 2.88920
+[2026-11-22 17:55:44] INFO –   - MAE              : 2.8892 years
+[2026-11-22 17:55:44] INFO –   - MSE              : 14.1522
+[2026-11-22 17:55:44] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 17:55:44] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 17:55:44] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 17:55:44] INFO –   - Samples          : 77860
+[2026-11-22 17:55:44] INFO –   - Grad Clip        : 1.0
+[2026-11-22 17:55:44] INFO – [VALIDATION]
+[2026-11-22 17:55:44] INFO –   - Loss (MAE): 3.41122
+[2026-11-22 17:55:44] INFO –   - MAE  : 3.4112 years
+[2026-11-22 17:55:44] INFO –   - MSE  : 20.3665
+[2026-11-22 17:55:44] INFO –   - RMSE : 4.5129
+[2026-11-22 17:55:44] INFO –   - R²   : 0.9275
+[2026-11-22 17:55:44] INFO – [MODEL STATUS]
+[2026-11-22 17:55:44] INFO –   - Best Val MAE : 3.3836 years
+[2026-11-22 17:55:44] INFO –   - Best Epoch   : 19
+[2026-11-22 17:55:44] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 17:55:44] INFO –   - Epoch Duration: 14:03
+[2026-11-22 17:55:44] INFO – ------------------------------------------------------------
+[2026-11-22 17:55:44] INFO –   → Latest checkpoint saved (epoch 20).
+[2026-11-22 18:15:13] INFO – ============================================================
+[2026-11-22 18:15:13] INFO – EPOCH [21/30]
+[2026-11-22 18:15:13] INFO – ============================================================
+[2026-11-22 18:15:13] INFO – [TRAIN]
+[2026-11-22 18:15:13] INFO –   - Loss (MAE): 2.87318
+[2026-11-22 18:15:13] INFO –   - MAE              : 2.8732 years
+[2026-11-22 18:15:13] INFO –   - MSE              : 13.9986
+[2026-11-22 18:15:13] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 18:15:13] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 18:15:13] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 18:15:13] INFO –   - Samples          : 77860
+[2026-11-22 18:15:13] INFO –   - Grad Clip        : 1.0
+[2026-11-22 18:15:13] INFO – [VALIDATION]
+[2026-11-22 18:15:13] INFO –   - Loss (MAE): 3.33566
+[2026-11-22 18:15:13] INFO –   - MAE  : 3.3357 years
+[2026-11-22 18:15:13] INFO –   - MSE  : 19.3546
+[2026-11-22 18:15:13] INFO –   - RMSE : 4.3994
+[2026-11-22 18:15:13] INFO –   - R²   : 0.9311
+[2026-11-22 18:15:13] INFO – [MODEL STATUS]
+[2026-11-22 18:15:13] INFO –   - Best Val MAE : 3.3836 years
+[2026-11-22 18:15:13] INFO –   - Best Epoch   : 19
+[2026-11-22 18:15:13] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 18:15:13] INFO –   - Epoch Duration: 19:28
+[2026-11-22 18:15:13] INFO – ------------------------------------------------------------
+[2026-11-22 18:15:15] INFO –   → Latest checkpoint saved (epoch 21).
+[2026-11-22 18:15:18] INFO –   ★ New best Val MAE = 3.3357 at epoch 21 → best_model.pth saved.
+[2026-11-22 18:44:52] INFO – ============================================================
+[2026-11-22 18:44:52] INFO – EPOCH [22/30]
+[2026-11-22 18:44:52] INFO – ============================================================
+[2026-11-22 18:44:52] INFO – [TRAIN]
+[2026-11-22 18:44:52] INFO –   - Loss (MAE): 2.82394
+[2026-11-22 18:44:52] INFO –   - MAE              : 2.8239 years
+[2026-11-22 18:44:52] INFO –   - MSE              : 13.5621
+[2026-11-22 18:44:52] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 18:44:52] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 18:44:52] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 18:44:52] INFO –   - Samples          : 77860
+[2026-11-22 18:44:52] INFO –   - Grad Clip        : 1.0
+[2026-11-22 18:44:52] INFO – [VALIDATION]
+[2026-11-22 18:44:52] INFO –   - Loss (MAE): 3.32231
+[2026-11-22 18:44:52] INFO –   - MAE  : 3.3223 years
+[2026-11-22 18:44:52] INFO –   - MSE  : 19.2496
+[2026-11-22 18:44:52] INFO –   - RMSE : 4.3874
+[2026-11-22 18:44:52] INFO –   - R²   : 0.9315
+[2026-11-22 18:44:52] INFO – [MODEL STATUS]
+[2026-11-22 18:44:52] INFO –   - Best Val MAE : 3.3357 years
+[2026-11-22 18:44:52] INFO –   - Best Epoch   : 21
+[2026-11-22 18:44:52] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 18:44:52] INFO –   - Epoch Duration: 29:31
+[2026-11-22 18:44:52] INFO – ------------------------------------------------------------
+[2026-11-22 18:44:55] INFO –   → Latest checkpoint saved (epoch 22).
+[2026-11-22 18:44:57] INFO –   ★ New best Val MAE = 3.3223 at epoch 22 → best_model.pth saved.
+[2026-11-22 19:07:49] INFO – ============================================================
+[2026-11-22 19:07:49] INFO – EPOCH [23/30]
+[2026-11-22 19:07:49] INFO – ============================================================
+[2026-11-22 19:07:49] INFO – [TRAIN]
+[2026-11-22 19:07:49] INFO –   - Loss (MAE): 2.78717
+[2026-11-22 19:07:49] INFO –   - MAE              : 2.7872 years
+[2026-11-22 19:07:49] INFO –   - MSE              : 13.1733
+[2026-11-22 19:07:49] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 19:07:49] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 19:07:49] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 19:07:49] INFO –   - Samples          : 77860
+[2026-11-22 19:07:49] INFO –   - Grad Clip        : 1.0
+[2026-11-22 19:07:49] INFO – [VALIDATION]
+[2026-11-22 19:07:49] INFO –   - Loss (MAE): 3.28075
+[2026-11-22 19:07:49] INFO –   - MAE  : 3.2807 years
+[2026-11-22 19:07:49] INFO –   - MSE  : 18.7036
+[2026-11-22 19:07:49] INFO –   - RMSE : 4.3248
+[2026-11-22 19:07:49] INFO –   - R²   : 0.9334
+[2026-11-22 19:07:49] INFO – [MODEL STATUS]
+[2026-11-22 19:07:49] INFO –   - Best Val MAE : 3.3223 years
+[2026-11-22 19:07:49] INFO –   - Best Epoch   : 22
+[2026-11-22 19:07:49] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 19:07:49] INFO –   - Epoch Duration: 22:49
+[2026-11-22 19:07:49] INFO – ------------------------------------------------------------
+[2026-11-22 19:07:49] INFO –   → Latest checkpoint saved (epoch 23).
+[2026-11-22 19:07:50] INFO –   ★ New best Val MAE = 3.2807 at epoch 23 → best_model.pth saved.
+[2026-11-22 19:21:55] INFO – ============================================================
+[2026-11-22 19:21:55] INFO – EPOCH [24/30]
+[2026-11-22 19:21:55] INFO – ============================================================
+[2026-11-22 19:21:55] INFO – [TRAIN]
+[2026-11-22 19:21:55] INFO –   - Loss (MAE): 2.75888
+[2026-11-22 19:21:55] INFO –   - MAE              : 2.7589 years
+[2026-11-22 19:21:55] INFO –   - MSE              : 12.9005
+[2026-11-22 19:21:55] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 19:21:55] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 19:21:55] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 19:21:55] INFO –   - Samples          : 77860
+[2026-11-22 19:21:55] INFO –   - Grad Clip        : 1.0
+[2026-11-22 19:21:55] INFO – [VALIDATION]
+[2026-11-22 19:21:55] INFO –   - Loss (MAE): 3.28639
+[2026-11-22 19:21:55] INFO –   - MAE  : 3.2864 years
+[2026-11-22 19:21:55] INFO –   - MSE  : 19.1836
+[2026-11-22 19:21:55] INFO –   - RMSE : 4.3799
+[2026-11-22 19:21:55] INFO –   - R²   : 0.9317
+[2026-11-22 19:21:55] INFO – [MODEL STATUS]
+[2026-11-22 19:21:55] INFO –   - Best Val MAE : 3.2807 years
+[2026-11-22 19:21:55] INFO –   - Best Epoch   : 23
+[2026-11-22 19:21:55] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 19:21:55] INFO –   - Epoch Duration: 14:04
+[2026-11-22 19:21:55] INFO – ------------------------------------------------------------
+[2026-11-22 19:21:55] INFO –   → Latest checkpoint saved (epoch 24).
+[2026-11-22 19:36:12] INFO – ============================================================
+[2026-11-22 19:36:12] INFO – EPOCH [25/30]
+[2026-11-22 19:36:12] INFO – ============================================================
+[2026-11-22 19:36:12] INFO – [TRAIN]
+[2026-11-22 19:36:12] INFO –   - Loss (MAE): 2.72734
+[2026-11-22 19:36:12] INFO –   - MAE              : 2.7273 years
+[2026-11-22 19:36:12] INFO –   - MSE              : 12.6324
+[2026-11-22 19:36:12] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 19:36:12] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 19:36:12] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 19:36:12] INFO –   - Samples          : 77860
+[2026-11-22 19:36:12] INFO –   - Grad Clip        : 1.0
+[2026-11-22 19:36:12] INFO – [VALIDATION]
+[2026-11-22 19:36:12] INFO –   - Loss (MAE): 3.29559
+[2026-11-22 19:36:12] INFO –   - MAE  : 3.2956 years
+[2026-11-22 19:36:12] INFO –   - MSE  : 19.1171
+[2026-11-22 19:36:12] INFO –   - RMSE : 4.3723
+[2026-11-22 19:36:12] INFO –   - R²   : 0.9319
+[2026-11-22 19:36:12] INFO – [MODEL STATUS]
+[2026-11-22 19:36:12] INFO –   - Best Val MAE : 3.2807 years
+[2026-11-22 19:36:12] INFO –   - Best Epoch   : 23
+[2026-11-22 19:36:12] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 19:36:12] INFO –   - Epoch Duration: 14:16
+[2026-11-22 19:36:12] INFO – ------------------------------------------------------------
+[2026-11-22 19:36:13] INFO –   → Latest checkpoint saved (epoch 25).
+[2026-11-22 19:50:51] INFO – ============================================================
+[2026-11-22 19:50:51] INFO – EPOCH [26/30]
+[2026-11-22 19:50:51] INFO – ============================================================
+[2026-11-22 19:50:51] INFO – [TRAIN]
+[2026-11-22 19:50:51] INFO –   - Loss (MAE): 2.69530
+[2026-11-22 19:50:51] INFO –   - MAE              : 2.6953 years
+[2026-11-22 19:50:51] INFO –   - MSE              : 12.3628
+[2026-11-22 19:50:51] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 19:50:51] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 19:50:51] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 19:50:51] INFO –   - Samples          : 77860
+[2026-11-22 19:50:51] INFO –   - Grad Clip        : 1.0
+[2026-11-22 19:50:51] INFO – [VALIDATION]
+[2026-11-22 19:50:51] INFO –   - Loss (MAE): 3.45257
+[2026-11-22 19:50:51] INFO –   - MAE  : 3.4526 years
+[2026-11-22 19:50:51] INFO –   - MSE  : 20.7736
+[2026-11-22 19:50:51] INFO –   - RMSE : 4.5578
+[2026-11-22 19:50:51] INFO –   - R²   : 0.9260
+[2026-11-22 19:50:51] INFO – [MODEL STATUS]
+[2026-11-22 19:50:51] INFO –   - Best Val MAE : 3.2807 years
+[2026-11-22 19:50:51] INFO –   - Best Epoch   : 23
+[2026-11-22 19:50:51] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 19:50:51] INFO –   - Epoch Duration: 14:37
+[2026-11-22 19:50:51] INFO – ------------------------------------------------------------
+[2026-11-22 19:50:53] INFO –   → Latest checkpoint saved (epoch 26).
+[2026-11-22 20:20:11] INFO – ============================================================
+[2026-11-22 20:20:11] INFO – EPOCH [27/30]
+[2026-11-22 20:20:11] INFO – ============================================================
+[2026-11-22 20:20:11] INFO – [TRAIN]
+[2026-11-22 20:20:11] INFO –   - Loss (MAE): 2.67223
+[2026-11-22 20:20:11] INFO –   - MAE              : 2.6722 years
+[2026-11-22 20:20:11] INFO –   - MSE              : 12.1317
+[2026-11-22 20:20:11] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 20:20:11] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 20:20:11] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 20:20:11] INFO –   - Samples          : 77860
+[2026-11-22 20:20:11] INFO –   - Grad Clip        : 1.0
+[2026-11-22 20:20:11] INFO – [VALIDATION]
+[2026-11-22 20:20:11] INFO –   - Loss (MAE): 3.78526
+[2026-11-22 20:20:11] INFO –   - MAE  : 3.7853 years
+[2026-11-22 20:20:11] INFO –   - MSE  : 24.7984
+[2026-11-22 20:20:11] INFO –   - RMSE : 4.9798
+[2026-11-22 20:20:11] INFO –   - R²   : 0.9117
+[2026-11-22 20:20:11] INFO – [MODEL STATUS]
+[2026-11-22 20:20:11] INFO –   - Best Val MAE : 3.2807 years
+[2026-11-22 20:20:11] INFO –   - Best Epoch   : 23
+[2026-11-22 20:20:11] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 20:20:11] INFO –   - Epoch Duration: 29:15
+[2026-11-22 20:20:11] INFO – ------------------------------------------------------------
+[2026-11-22 20:20:13] INFO –   → Latest checkpoint saved (epoch 27).
+[2026-11-22 20:47:42] INFO – ============================================================
+[2026-11-22 20:47:42] INFO – EPOCH [28/30]
+[2026-11-22 20:47:42] INFO – ============================================================
+[2026-11-22 20:47:42] INFO – [TRAIN]
+[2026-11-22 20:47:42] INFO –   - Loss (MAE): 2.66210
+[2026-11-22 20:47:42] INFO –   - MAE              : 2.6621 years
+[2026-11-22 20:47:42] INFO –   - MSE              : 12.0132
+[2026-11-22 20:47:42] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 20:47:42] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 20:47:42] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 20:47:42] INFO –   - Samples          : 77860
+[2026-11-22 20:47:42] INFO –   - Grad Clip        : 1.0
+[2026-11-22 20:47:42] INFO – [VALIDATION]
+[2026-11-22 20:47:42] INFO –   - Loss (MAE): 3.15742
+[2026-11-22 20:47:42] INFO –   - MAE  : 3.1574 years
+[2026-11-22 20:47:42] INFO –   - MSE  : 17.7592
+[2026-11-22 20:47:42] INFO –   - RMSE : 4.2142
+[2026-11-22 20:47:42] INFO –   - R²   : 0.9368
+[2026-11-22 20:47:42] INFO – [MODEL STATUS]
+[2026-11-22 20:47:42] INFO –   - Best Val MAE : 3.2807 years
+[2026-11-22 20:47:42] INFO –   - Best Epoch   : 23
+[2026-11-22 20:47:42] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 20:47:42] INFO –   - Epoch Duration: 27:27
+[2026-11-22 20:47:42] INFO – ------------------------------------------------------------
+[2026-11-22 20:47:44] INFO –   → Latest checkpoint saved (epoch 28).
+[2026-11-22 20:47:47] INFO –   ★ New best Val MAE = 3.1574 at epoch 28 → best_model.pth saved.
+[2026-11-22 21:17:28] INFO – ============================================================
+[2026-11-22 21:17:28] INFO – EPOCH [29/30]
+[2026-11-22 21:17:28] INFO – ============================================================
+[2026-11-22 21:17:28] INFO – [TRAIN]
+[2026-11-22 21:17:28] INFO –   - Loss (MAE): 2.63088
+[2026-11-22 21:17:28] INFO –   - MAE              : 2.6309 years
+[2026-11-22 21:17:28] INFO –   - MSE              : 11.7545
+[2026-11-22 21:17:28] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 21:17:28] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 21:17:28] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 21:17:28] INFO –   - Samples          : 77860
+[2026-11-22 21:17:28] INFO –   - Grad Clip        : 1.0
+[2026-11-22 21:17:28] INFO – [VALIDATION]
+[2026-11-22 21:17:28] INFO –   - Loss (MAE): 3.29434
+[2026-11-22 21:17:28] INFO –   - MAE  : 3.2943 years
+[2026-11-22 21:17:28] INFO –   - MSE  : 19.2560
+[2026-11-22 21:17:28] INFO –   - RMSE : 4.3882
+[2026-11-22 21:17:28] INFO –   - R²   : 0.9314
+[2026-11-22 21:17:28] INFO – [MODEL STATUS]
+[2026-11-22 21:17:28] INFO –   - Best Val MAE : 3.1574 years
+[2026-11-22 21:17:28] INFO –   - Best Epoch   : 28
+[2026-11-22 21:17:28] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 21:17:28] INFO –   - Epoch Duration: 29:38
+[2026-11-22 21:17:28] INFO – ------------------------------------------------------------
+[2026-11-22 21:17:31] INFO –   → Latest checkpoint saved (epoch 29).
+[2026-11-22 21:45:09] INFO – ============================================================
+[2026-11-22 21:45:09] INFO – EPOCH [30/30]
+[2026-11-22 21:45:09] INFO – ============================================================
+[2026-11-22 21:45:09] INFO – [TRAIN]
+[2026-11-22 21:45:09] INFO –   - Loss (MAE): 2.60962
+[2026-11-22 21:45:09] INFO –   - MAE              : 2.6096 years
+[2026-11-22 21:45:09] INFO –   - MSE              : 11.5455
+[2026-11-22 21:45:09] INFO –   - L1 Regularisation: 0.000000 (disabled)
+[2026-11-22 21:45:09] INFO –   - L2 (weight_decay): 1.00e-04 via AdamW
+[2026-11-22 21:45:09] INFO –   - Learning Rate    : 1.00e-04
+[2026-11-22 21:45:09] INFO –   - Samples          : 77860
+[2026-11-22 21:45:09] INFO –   - Grad Clip        : 1.0
+[2026-11-22 21:45:09] INFO – [VALIDATION]
+[2026-11-22 21:45:09] INFO –   - Loss (MAE): 3.19979
+[2026-11-22 21:45:09] INFO –   - MAE  : 3.1998 years
+[2026-11-22 21:45:09] INFO –   - MSE  : 18.1174
+[2026-11-22 21:45:09] INFO –   - RMSE : 4.2565
+[2026-11-22 21:45:09] INFO –   - R²   : 0.9355
+[2026-11-22 21:45:09] INFO – [MODEL STATUS]
+[2026-11-22 21:45:09] INFO –   - Best Val MAE : 3.1574 years
+[2026-11-22 21:45:09] INFO –   - Best Epoch   : 28
+[2026-11-22 21:45:09] INFO –   - Learning Rate: 1.00e-04
+[2026-11-22 21:45:09] INFO –   - Epoch Duration: 27:35
+[2026-11-22 21:45:09] INFO – ------------------------------------------------------------
+[2026-11-22 21:45:11] INFO –   → Latest checkpoint saved (epoch 30).
+[2026-11-22 21:45:13] INFO – Saving training history and plots …
+[2026-11-22 21:45:16] INFO – Artifacts saved to: E:\Tài liệu học\2026-2027\học sâu ơi là sâu\CourseWork\artifact\experiment
+[2026-11-22 21:45:16] INFO – ============================================================
+[2026-11-22 21:45:16] INFO – FINAL EVALUATION ON TEST SET
+[2026-11-22 21:45:16] INFO – ============================================================
+[2026-11-22 21:45:18] INFO – Loaded model weights from 'E:\Tài liệu học\2026-2027\học sâu ơi là sâu\CourseWork\trained_model\experiment\best_model.pth'
+[2026-11-22 21:45:18] INFO – Resuming from epoch 28, best MAE = 3.1574
+[2026-11-22 21:49:38] INFO – [TEST RESULTS]
+[2026-11-22 21:49:38] INFO –   - Loss (MAE): 4.85595
+[2026-11-22 21:49:38] INFO –   - MAE  : 4.8560 years
+[2026-11-22 21:49:38] INFO –   - MSE  : 40.9063
+[2026-11-22 21:49:38] INFO –   - RMSE : 6.3958
+[2026-11-22 21:49:38] INFO –   - R²   : 0.8473
+[2026-11-22 21:49:38] INFO –   - Best checkpoint from epoch 28
+[2026-11-22 21:49:38] INFO – Saving per-sample test predictions …
+[2026-11-22 21:52:22] INFO –   Predictions saved: E:\Tài liệu học\2026-2027\học sâu ơi là sâu\CourseWork\artifact\experiment\test_predictions.csv (25595 samples)
+[2026-11-22 21:52:22] INFO – Training complete.
+[2026-11-22 21:52:22] INFO – Best Val MAE : 3.1574 (epoch 28)
+[2026-11-22 21:52:22] INFO – Test MAE     : 4.8560
+[2026-11-27 00:23:01] INFO – ============================================================
+[2026-11-27 00:23:01] INFO – Medical Image Regression — Chest X-ray Age Prediction
+[2026-11-27 00:23:01] INFO – Experiment: experiment
+[2026-11-27 00:23:01] INFO – Loss function   : MAE
+[2026-11-27 00:23:01] INFO – Aug strategy    : standard
+[2026-11-27 00:23:01] INFO – L1 regularisation: OFF
+[2026-11-27 00:23:01] INFO – L2 (weight_decay): 0.0001
+[2026-11-27 00:23:01] INFO – Epochs: 30, Batch: 32, LR: 0.0001
+[2026-11-27 00:23:01] INFO – Metadata dim    : 16  (sex=1, view=1, findings=14)
+[2026-11-27 00:23:01] INFO – Finding labels  : ['Atelectasis', 'Cardiomegaly', 'Consolidation', 'Edema', 'Effusion', 'Emphysema', 'Fibrosis', 'Hernia', 'Infiltration', 'Mass', 'Nodule', 'Pleural_Thickening', 'Pneumonia', 'Pneumothorax']
+[2026-11-27 00:23:01] INFO – ============================================================
+[2026-11-27 00:23:01] INFO – Device: cpu
+[2026-11-27 00:23:01] INFO –   PyTorch version: 2.5.1+cu121
+[2026-11-27 00:23:01] INFO – Building datasets …
+[2026-11-27 00:23:02] INFO – Dataset split — Train: 77860, Val: 8651, Test: 25595
+[2026-11-27 00:23:02] INFO – Target 'Patient Age' stats (train+val): mean=46.6, std=16.7, min=1, max=95
+[2026-11-27 00:23:02] INFO – Building model (MetadataAwareEfficientNetV2SConcat) …
+[2026-11-27 00:23:02] INFO – Trainable parameters: 20,580,193
+[2026-11-27 00:23:02] INFO – Criterion : L1Loss (MAE)
+[2026-11-27 00:23:02] INFO – Optimizer : AdamW (lr=0.0001, weight_decay=0.0001)
+[2026-11-27 00:23:02] INFO – Scheduler : plateau
+[2026-11-27 00:23:02] INFO – Starting training from epoch 1 to 30.
+[2026-11-27 00:23:58] INFO – ============================================================
+[2026-11-27 00:23:58] INFO – Medical Image Regression — Chest X-ray Age Prediction
+[2026-11-27 00:23:58] INFO – Experiment: experiment
+[2026-11-27 00:23:58] INFO – Loss function   : MAE
+[2026-11-27 00:23:58] INFO – Aug strategy    : standard
+[2026-11-27 00:23:58] INFO – L1 regularisation: OFF
+[2026-11-27 00:23:58] INFO – L2 (weight_decay): 0.0001
+[2026-11-27 00:23:58] INFO – Epochs: 30, Batch: 32, LR: 0.0001
+[2026-11-27 00:23:58] INFO – Metadata dim    : 16  (sex=1, view=1, findings=14)
+[2026-11-27 00:23:58] INFO – Finding labels  : ['Atelectasis', 'Cardiomegaly', 'Consolidation', 'Edema', 'Effusion', 'Emphysema', 'Fibrosis', 'Hernia', 'Infiltration', 'Mass', 'Nodule', 'Pleural_Thickening', 'Pneumonia', 'Pneumothorax']
+[2026-11-27 00:23:58] INFO – ============================================================
+[2026-11-27 00:24:00] INFO – Device: cuda
+[2026-11-27 00:24:00] INFO –   GPU: NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-11-27 00:24:00] INFO –   VRAM total : 6.4 GB
+[2026-11-27 00:24:00] INFO –   CUDA version: 12.1
+[2026-11-27 00:24:00] INFO –   PyTorch version: 2.5.1+cu121
+[2026-11-27 00:24:00] INFO – Building datasets …
+[2026-11-27 00:24:01] INFO – Dataset split — Train: 77860, Val: 8651, Test: 25595
+[2026-11-27 00:24:01] INFO – Target 'Patient Age' stats (train+val): mean=46.6, std=16.7, min=1, max=95
+[2026-11-27 00:24:01] INFO – Building model (MetadataAwareEfficientNetV2SConcat) …
+[2026-11-27 00:24:02] INFO – Trainable parameters: 20,580,193
+[2026-11-27 00:24:02] INFO – Criterion : L1Loss (MAE)
+[2026-11-27 00:24:02] INFO – Optimizer : AdamW (lr=0.0001, weight_decay=0.0001)
+[2026-11-27 00:24:02] INFO – Scheduler : plateau
+[2026-11-27 00:24:02] INFO – Starting training from epoch 1 to 30.
+[2026-11-27 01:43:17] INFO – ============================================================
+[2026-11-27 01:43:17] INFO – Medical Image Regression — Chest X-ray Age Prediction
+[2026-11-27 01:43:17] INFO – Experiment: experiment
+[2026-11-27 01:43:17] INFO – Loss function   : MAE
+[2026-11-27 01:43:17] INFO – Aug strategy    : standard
+[2026-11-27 01:43:17] INFO – L1 regularisation: OFF
+[2026-11-27 01:43:17] INFO – L2 (weight_decay): 0.0001
+[2026-11-27 01:43:17] INFO – Epochs: 30, Batch: 32, LR: 0.0001
+[2026-11-27 01:43:17] INFO – Metadata dim    : 16  (sex=1, view=1, findings=14)
+[2026-11-27 01:43:17] INFO – Finding labels  : ['Atelectasis', 'Cardiomegaly', 'Consolidation', 'Edema', 'Effusion', 'Emphysema', 'Fibrosis', 'Hernia', 'Infiltration', 'Mass', 'Nodule', 'Pleural_Thickening', 'Pneumonia', 'Pneumothorax']
+[2026-11-27 01:43:17] INFO – ============================================================
+[2026-11-27 01:43:19] INFO – Device: cuda
+[2026-11-27 01:43:19] INFO –   GPU: NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-11-27 01:43:19] INFO –   VRAM total : 6.4 GB
+[2026-11-27 01:43:19] INFO –   CUDA version: 12.1
+[2026-11-27 01:43:19] INFO –   PyTorch version: 2.5.1+cu121
+[2026-11-27 01:43:19] INFO – Building datasets …
+[2026-11-27 01:43:20] INFO – Dataset split — Train: 77860, Val: 8651, Test: 25595
+[2026-11-27 01:43:20] INFO – Target 'Patient Age' stats (train+val): mean=46.6, std=16.7, min=1, max=95
+[2026-11-27 01:43:20] INFO – Building model (MetadataAwareEfficientNetV2SConcat) …
+[2026-11-27 01:43:20] INFO – Trainable parameters: 20,580,193
+[2026-11-27 01:43:21] INFO – Criterion : L1Loss (MAE)
+[2026-11-27 01:43:21] INFO – Optimizer : AdamW (lr=0.0001, weight_decay=0.0001)
+[2026-11-27 01:43:21] INFO – Scheduler : plateau
+[2026-11-27 01:43:21] INFO – Starting training from epoch 1 to 30.
+[2026-11-27 01:43:40] INFO – ============================================================
+[2026-11-27 01:43:40] INFO – Medical Image Regression — Chest X-ray Age Prediction
+[2026-11-27 01:43:40] INFO – Experiment: experiment
+[2026-11-27 01:43:40] INFO – Loss function   : MAE
+[2026-11-27 01:43:40] INFO – Aug strategy    : standard
+[2026-11-27 01:43:40] INFO – L1 regularisation: OFF
+[2026-11-27 01:43:40] INFO – L2 (weight_decay): 0.0001
+[2026-11-27 01:43:40] INFO – Epochs: 30, Batch: 32, LR: 0.0001
+[2026-11-27 01:43:40] INFO – Metadata dim    : 16  (sex=1, view=1, findings=14)
+[2026-11-27 01:43:40] INFO – Finding labels  : ['Atelectasis', 'Cardiomegaly', 'Consolidation', 'Edema', 'Effusion', 'Emphysema', 'Fibrosis', 'Hernia', 'Infiltration', 'Mass', 'Nodule', 'Pleural_Thickening', 'Pneumonia', 'Pneumothorax']
+[2026-11-27 01:43:40] INFO – ============================================================
+[2026-11-27 01:43:40] INFO – Device: cuda
+[2026-11-27 01:43:40] INFO –   GPU: NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-11-27 01:43:40] INFO –   VRAM total : 6.4 GB
+[2026-11-27 01:43:40] INFO –   CUDA version: 12.1
+[2026-11-27 01:43:40] INFO –   PyTorch version: 2.5.1+cu121
+[2026-11-27 01:43:40] INFO – Building datasets …
+[2026-11-27 01:43:42] INFO – Dataset split — Train: 77860, Val: 8651, Test: 25595
+[2026-11-27 01:43:42] INFO – Target 'Patient Age' stats (train+val): mean=46.6, std=16.7, min=1, max=95
+[2026-11-27 01:43:42] INFO – Building model (MetadataAwareEfficientNetV2SConcat) …
+[2026-11-27 01:43:43] INFO – Trainable parameters: 20,580,193
+[2026-11-27 01:43:44] INFO – Criterion : L1Loss (MAE)
+[2026-11-27 01:43:44] INFO – Optimizer : AdamW (lr=0.0001, weight_decay=0.0001)
+[2026-11-27 01:43:44] INFO – Scheduler : plateau
+[2026-11-27 01:43:44] INFO – Starting training from epoch 1 to 30.
+[2026-11-27 02:41:56] INFO – ============================================================
+[2026-11-27 02:41:56] INFO – Medical Image Regression — Chest X-ray Age Prediction
+[2026-11-27 02:41:56] INFO – Experiment: experiment
+[2026-11-27 02:41:56] INFO – Loss function   : MAE
+[2026-11-27 02:41:56] INFO – Aug strategy    : standard
+[2026-11-27 02:41:56] INFO – L1 regularisation: OFF
+[2026-11-27 02:41:56] INFO – L2 (weight_decay): 0.005
+[2026-11-27 02:41:56] INFO – Epochs: 35, Batch: 32, LR: 0.0001
+[2026-11-27 02:41:56] INFO – Metadata dim    : 16  (sex=1, view=1, findings=14)
+[2026-11-27 02:41:56] INFO – Finding labels  : ['Atelectasis', 'Cardiomegaly', 'Consolidation', 'Edema', 'Effusion', 'Emphysema', 'Fibrosis', 'Hernia', 'Infiltration', 'Mass', 'Nodule', 'Pleural_Thickening', 'Pneumonia', 'Pneumothorax']
+[2026-11-27 02:41:56] INFO – ============================================================
+[2026-11-27 02:41:58] INFO – Device: cuda
+[2026-11-27 02:41:58] INFO –   GPU: NVIDIA GeForce RTX 4050 Laptop GPU
+[2026-11-27 02:41:58] INFO –   VRAM total : 6.4 GB
+[2026-11-27 02:41:58] INFO –   CUDA version: 12.1
+[2026-11-27 02:41:58] INFO –   PyTorch version: 2.5.1+cu121
+[2026-11-27 02:41:58] INFO – Building datasets …
+[2026-11-27 02:42:00] INFO – Dataset split — Train: 77860, Val: 8651, Test: 25595
+[2026-11-27 02:42:00] INFO – Target 'Patient Age' stats (train+val): mean=46.6, std=16.7, min=1, max=95
+[2026-11-27 02:42:00] INFO – Building model (MetadataAwareEfficientNetV2SConcat) …
+[2026-11-27 02:42:01] INFO – Trainable parameters: 20,580,193
+[2026-11-27 02:42:02] INFO – Criterion : L1Loss (MAE)
+[2026-11-27 02:42:02] INFO – Optimizer : AdamW (lr=0.0001, weight_decay=0.005)
+[2026-11-27 02:42:02] INFO – Scheduler : cosine
+[2026-11-27 02:42:02] INFO – Starting training from epoch 1 to 35.

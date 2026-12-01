@@ -1,0 +1,137 @@
+==============================================================================
+ ĐÁNH GIÁ HIỆU SUẤT MÔ HÌNH – MetadataAwareEfficientNetV2 (dự đoán tuổi từ X-quang)
+==============================================================================
+ Thời điểm đo : 2026-11-28 04:11:00
+ Checkpoint   : E:\Tài liệu học\2026-2027\học sâu ơi là sâu\CourseWork\trained_model\experiment\best_model.pth
+ Thiết bị đo  : cuda (NVIDIA GeForce RTX 4050 Laptop GPU)
+ Tổng thời gian đánh giá hiệu suất: 03:34
+
+[1] MÔI TRƯỜNG ĐO
+------------------------------------------------------------------------------
+  Hệ điều hành       : Windows 10
+  Python / PyTorch   : 3.10.9 / 2.5.1+cu121  (torchvision 0.20.1+cu121, timm 1.0.31)
+  CPU                : 13th Gen Intel(R) Core(TM) i7-13620H (10 lõi vật lý / 16 luồng), torch threads = 10
+  RAM hệ thống       : 15.7 GB (còn trống 2.2 GB lúc bắt đầu đo)
+  GPU                : NVIDIA GeForce RTX 4050 Laptop GPU – 6.0 GB VRAM, compute capability 8.9, 20 SM
+  CUDA / cuDNN       : 12.1 / 90100  (cudnn.benchmark = True)
+
+[2] THỜI GIAN KHỞI TẠO & NẠP MÔ HÌNH
+------------------------------------------------------------------------------
+  Khởi tạo CUDA context      : 0.105 s  (RAM +98.2 MB, VRAM GPU đang dùng 1072 MB)
+  Đọc file checkpoint        : 0.201 s  (file 237.8 MB)
+  Dựng kiến trúc model       : 0.255 s
+  Nạp trọng số (state_dict)  : 0.025 s
+  Chuyển model lên device    : 0.069 s
+  => Tổng thời gian nạp      : 0.551 s
+  RAM tăng thêm sau khi nạp  : 349.5 MB  (RAM tiến trình hiện tại 967.8 MB)
+  VRAM cho trọng số model    : 80.5 MB  (VRAM GPU đang dùng 1168 MB, gồm CUDA context)
+  Khởi tạo dataset tập test  : 0.279 s  (25595 ảnh, 800 batch)
+
+[3] DUNG LƯỢNG & CHI PHÍ TÍNH TOÁN
+------------------------------------------------------------------------------
+  Tổng số tham số            : 20,666,977  (trainable: 20,666,977)
+  Bộ nhớ trọng số FP32       : 78.84 MB  | FP16 ước tính: 39.42 MB
+  Buffers (thống kê BN)      : 0.59 MB
+  Kích thước state_dict      : 79.71 MB
+  File checkpoint / state_dict: 2.98x – file lớn hơn vì còn lưu optimizer state (AdamW)
+  FLOPs cho 1 ảnh            : 5.687 GFLOPs  (≈ 2.844 GMACs), input [1, 1, 224, 224]
+
+  Khối                         Tham số  % tham số     GFLOPs   % FLOPs
+  stem                             264      0.00%      0.005     0.10%
+  early_stages                 903,200      4.37%      3.073    54.04%
+  late_stages               19,273,592     93.26%      2.608    45.85%
+  metadata_extractor            38,016      0.18%      0.000     0.00%
+  gating_fusion                 58,176      0.28%      0.000     0.00%
+  regression_head              393,729      1.91%      0.001     0.01%
+
+[4] ĐỘ TRỄ & THÔNG LƯỢNG THEO BATCH SIZE (đầu vào tổng hợp, chưa tính đọc ảnh)
+------------------------------------------------------------------------------
+  Prec  Batch     Cold     Mean     Std      P50      P95      P99   ms/ảnh    ảnh/s    VRAM
+                  (ms)     (ms)    (ms)     (ms)     (ms)     (ms)                      (MB)
+  FP32      1    20.87    16.23    2.74    15.04    20.09    21.07   16.227     59.9      97
+  FP32      2   637.62    16.93    1.98    17.11    20.09    21.18    8.464    116.1     963
+  FP32      4   475.53    16.16    2.30    15.73    20.16    21.52    4.040    241.2     972
+  FP32      8   439.80    16.72    2.56    16.54    21.71    22.82    2.090    457.2     988
+  FP32     16   545.28    29.11    0.14    29.08    29.36    29.39    1.819    560.5    1023
+  FP32     32   809.17    70.66    0.23    70.63    71.08    71.13    2.208    456.7    1091
+  FP16      1   929.32    20.67    2.17    20.98    23.90    25.28   20.673     47.9     196
+  FP16      2   613.06    19.95    2.56    18.96    25.64    26.96    9.976     88.9     199
+  FP16      4   607.78    24.00   10.66    20.08    43.56    67.71    6.001    191.1     205
+  FP16      8   723.67    23.90    3.64    23.44    29.45    34.21    2.987    347.6     216
+  FP16     16   693.24    23.15    4.40    22.07    30.35    32.61    1.447    779.5     238
+  FP16     32   913.69    36.24    0.31    36.19    36.78    37.00    1.133    890.9     386
+  Cold = lần chạy đầu tiên của batch size đó (gồm khởi tạo kernel / autotune cuDNN).
+  Mean/Std/P50/P95/P99 = độ trễ 1 lần forward cả batch; ảnh/s đo khi chạy liên tục.
+
+  => Độ trễ suy luận 1 lần (batch=1, FP32): mean 16.23 ms, P95 20.09 ms, P99 21.07 ms
+     → tối đa ~50 lần dự đoán/giây nếu xử lý từng ảnh một (theo P95)
+  => Thông lượng cao nhất: 890.9 ảnh/s tại batch 32 (FP16)
+
+[5] VRAM THEO BATCH SIZE
+------------------------------------------------------------------------------
+  Prec  Batch   Peak alloc  Peak reserved   Activation   GPU đang dùng
+                      (MB)           (MB)         (MB)            (MB)
+  FP32      1         96.7          120.0          7.8            1204
+  FP32      2        962.7          972.0        873.6            1204
+  FP32      4        972.2          980.0        882.8            1226
+  FP32      8        988.4         1012.0        898.2            1266
+  FP32     16       1022.9         1044.0        931.1            1352
+  FP32     32       1091.1         1108.0        996.3            1484
+  FP16      1        196.3          204.0        107.4            1234
+  FP16      2        199.5          204.0        110.4            1256
+  FP16      4        204.6          222.0        115.2            1256
+  FP16      8        215.7          222.0        125.5            1276
+  FP16     16        237.9          262.0        146.2            1318
+  FP16     32        385.7          420.0        290.9            1416
+  Peak alloc = bộ nhớ tensor lớn nhất; Activation = phần tăng thêm khi forward (không tính trọng số + input);
+  GPU đang dùng = toàn bộ VRAM của GPU (gồm CUDA context, cache), gần với nvidia-smi.
+
+[6] SO SÁNH FP32 VỚI FP16 / BF16 (AMP)
+------------------------------------------------------------------------------
+  FP16 batch    1: thông lượng x0.80, độ trễ nhanh hơn x0.78, VRAM peak giảm -103.0%
+  FP16 batch    2: thông lượng x0.77, độ trễ nhanh hơn x0.85, VRAM peak giảm 79.3%
+  FP16 batch    4: thông lượng x0.79, độ trễ nhanh hơn x0.67, VRAM peak giảm 79.0%
+  FP16 batch    8: thông lượng x0.76, độ trễ nhanh hơn x0.70, VRAM peak giảm 78.2%
+  FP16 batch   16: thông lượng x1.39, độ trễ nhanh hơn x1.26, VRAM peak giảm 76.7%
+  FP16 batch   32: thông lượng x1.95, độ trễ nhanh hơn x1.95, VRAM peak giảm 64.6%
+  Sai lệch tuổi dự đoán FP16 so với FP32 (trên 32 ảnh thật): lớn nhất 0.0450 năm, trung bình 0.0193 năm
+
+[8] END-TO-END TRÊN TẬP TEST (ảnh thật qua DataLoader)
+------------------------------------------------------------------------------
+  Số ảnh đã chạy / tập test  : 25,595 / 25,595  (800 batch, batch_size=32, num_workers=4, FP32)
+  Tổng thời gian             : 167.68 s (02:47)
+  Thông lượng end-to-end     : 152.6 ảnh/s  (ổn định, bỏ batch đầu: 181.3 ảnh/s)
+  Thời gian trung bình / ảnh : 6.551 ms
+  Thời gian chờ batch đầu    : 26.034 s  (khởi động worker 25.248 s)
+  Thời gian / batch          : mean 176.47 ms, P50 72.20 ms, P95 527.81 ms, max 720.10 ms
+
+  Giai đoạn                                 Tổng (s)    Tỉ lệ   Mean/batch   P95/batch
+  Đọc + tiền xử lý dữ liệu (DataLoader)        82.23    57.8%    101.93 ms   451.86 ms
+  Chép dữ liệu RAM → VRAM                       0.79     0.6%      0.97 ms     1.00 ms
+  Tính toán model (forward)                    58.99    41.5%     73.25 ms    85.24 ms
+  Chép kết quả VRAM → RAM                       0.26     0.2%      0.32 ms     0.60 ms
+  => Nút thắt cổ chai: Nút thắt ở khâu đọc/tiền xử lý dữ liệu (GPU phải chờ ảnh). Thử tăng --num_workers, đặt dữ liệu trên SSD, hoặc giảm kích thước ảnh gốc.
+
+[9] TÀI NGUYÊN SỬ DỤNG KHI CHẠY TẬP TEST
+------------------------------------------------------------------------------
+  RAM tiến trình chính       : peak 1804.7 MB, trung bình 1792.6 MB
+  RAM riêng các worker       : peak 1432.2 MB  (DataLoader workers, tính bằng USS)
+  RAM tổng (chính + worker)  : peak 3230.8 MB
+  RAM peak do OS ghi nhận    : 1806.7 MB  (tiến trình chính, tính từ đầu script)
+  CPU sử dụng (toàn bộ CPU)  : trung bình 17.2%, peak 33.8%
+  VRAM peak allocated        : 1070.2 MB
+  VRAM peak reserved         : 1092.0 MB
+  VRAM toàn GPU (peak)       : 2112 MB  (gồm CUDA context – gần với nvidia-smi)
+  Số mẫu theo dõi            : 1356 (mỗi 0.1 s)
+
+TÓM TẮT HIỆU SUẤT
+------------------------------------------------------------------------------
+  • Model 20.67 triệu tham số, trọng số 78.8 MB (FP32), 5.69 GFLOPs/ảnh
+  • Nạp model mất 0.55 s
+  • Độ trễ suy luận batch=1 (FP32): 16.23 ms (P95 20.09 ms)
+  • Thông lượng tối đa: 891 ảnh/s (batch 32, FP16)
+  • Chạy 25,595 ảnh test thật: 167.7 s, 152.6 ảnh/s; nút thắt: data
+  • RAM peak 1805 MB (tiến trình chính), 3231 MB (gồm worker)
+  • VRAM peak khi chạy test: 1070 MB allocated, 2112 MB toàn GPU
+  • FP16 lệch tối đa 0.0450 năm so với FP32
+==============================================================================
